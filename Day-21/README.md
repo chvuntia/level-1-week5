@@ -20,6 +20,6 @@ Complete this task for Assignment 1. Keep this folder inside the same public Wee
 - What saving does: stores the changes so they can be committed 
 - What a local commit records: it stages the changes so they can go to github
 - Why I push after committing: to get everything transferred over 
-- How I checked that GitHub has my final version: 
+- How I checked that GitHub has my final version: checked github repo
 
 Replace all TODOs with truthful observations. Submit only the repository root URL to the two Moodle assignments when all required work is ready; this folder is not a separate upload.
