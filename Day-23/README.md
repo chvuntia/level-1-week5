@@ -17,14 +17,15 @@ Complete this separate page for Assignment 1. Use your own fictional activity an
 
 ## My explanation
 
-- Fictional activity and why these two messages help a visitor: TODO
-- My button ID and paragraph ID: TODO
-- My Boolean variable and what each value means: TODO
-- My function name and the parameter it receives: TODO
-- Trace one activation from event to returned message to visible result: TODO
-- What `defer` helps with in this page: TODO
-- Any repair, retest, or unfinished part: TODO
+- Fictional activity and why these two messages help a visitor: The two messages encourage visitors to express their personal style, stay creative, and explore new fashion trends.
+- My button ID and paragraph ID: The button allows visitors to activate the message, and the paragraph displays the message on the page.
+- My Boolean variable and what each value means: My Boolean variable is isInspired. The value true means the visitor has activated the button and receives an encouraging message. The value false means the button has returned to the original message.
+- My function name and the parameter it receives: My function is named getFashionMessage, and it receives one Boolean parameter called isInspired. It uses an if/else statement to return a different message depending on whether the value is true or false.
+- Trace one activation from event to returned message to visible result: When the visitor clicks the button, the click event activates the function. The Boolean value changes from false to true, and the function returns, "Your style is amazing! Keep being creative!" The paragraph updates to display that message on the webpage.
+- What `defer` helps with in this page: The defer attribute allows the HTML page to load before the JavaScript runs. This helps ensure the button and paragraph exist before the JavaScript tries to select them.
+- Any repair, retest, or unfinished part: I will test the button to make sure the first click displays the inspirational message and the second click restores the original message. I will also check that the page displays correctly on different screen sizes.
 
 ## How I opened the page
 
 TODO: Explain the local file route or the Codespaces preview command/path you actually used, without credentials or private preview links.
+ I right clicked on index.html and selected reveal file in Explorer. 

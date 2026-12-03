@@ -20,7 +20,7 @@ Complete this separate page for Assignment 1. Choose fictional content different
 - What `style.css` contributes: the design
 - Element and CSS rule I inspected in DevTools: h1 and font size
 - One responsive choice, where it is in my code, and why it helps: media query in my style.css file to adjust the navigation links
-- Any repair, retest, or unfinished part: I saved my HTML, CSS, and Js files, opened my website in the browser, and checked the layout. I also tested the Js output in the browser console. No additional repairs were needed.
+- Any repair, retest, or unfinished part: I saved my HTML, CSS, and Js files, opened my website in the browser, and checked the layout. I also tested the Js output in the browser console. No additional repairs were needed. 
 
 ## How I opened the page
 
