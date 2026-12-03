@@ -4,15 +4,16 @@ Record actual observations after testing your own page. If you find a problem, r
 
 | Check | Expected behavior | Actual observation | Repair and retest, if needed |
 | --- | --- | --- | --- |
-| Initial load/reload | The first message is visible. | Not yet tested | — |
-| First activation | The alternate useful message appears. | Not yet tested | — |
-| Second activation | The exact first message returns. | Not yet tested | — |
-| Keyboard Tab | The button receives visibly indicated focus. | Not yet tested | — |
-| Keyboard Enter | The focused button switches the message. | Not yet tested | — |
-| Keyboard Space | The focused button switches the message. | Not yet tested | — |
-| Narrow width around 320px | Text and button remain usable without horizontal scrolling. | Not yet tested | — |
-| Browser Console | Reload and both states produce no uncaught JavaScript error. | Not yet tested | — |
+| Initial load/reload | The first message is visible. | tested, worked | — |
+| First activation | The alternate useful message appears. | tested, worked | — |
+| Second activation | The exact first message returns. |  tested, correct| — |
+| Keyboard Tab | The button receives visibly indicated focus. |  tested, correct| — |
+| Keyboard Enter | The focused button switches the message. | tested, correct | — |
+| Keyboard Space | The focused button switches the message. | correct | — |
+| Narrow width around 320px | Text and button remain usable without horizontal scrolling. | tested, correct| — |
+| Browser Console | Reload and both states produce no uncaught JavaScript error. | tested, correct| — |
 
-- Date and browser used: TODO
-- Exact initial and alternate messages I verified: TODO
-- One conclusion from these tests: TODO
+- Date and browser used: 12/3/26, explorer
+- Exact initial and alternate messages I verified: Initial message: “Explore new trends and find your inspiration!”
+Alternate message: “Your style is amazing! Keep being creative!”
+- One conclusion from these tests: focus button switches, message visible, Text and button remain usable without horizontal scrolling.
