@@ -4,11 +4,11 @@ Replace “Not yet tested” with your actual observations after testing. Write 
 
 | Check | Expected behavior | Actual observation | Repair and retest, if needed |
 | --- | --- | --- | --- |
-| Open this page | My fictional content displays and the linked CSS applies. | Not yet tested | — |
-| Wide viewport around 1280px | Content is readable and comfortably spaced. | Not yet tested | — |
-| Narrow viewport around 320px | Content stays readable with no horizontal scrolling. | Not yet tested | — |
-| DevTools inspection | I can identify an element and affecting CSS rule, try a temporary change, and record what I kept in source. | Not yet tested | — |
-| Save and reload | A CSS change I keep in the source survives reload. | Not yet tested | — |
+| Open this page | My fictional content displays and the linked CSS applies. | yes | — |
+| Wide viewport around 1280px | Content is readable and comfortably spaced. | tested, content readable with proper size & color | — |
+| Narrow viewport around 320px | Content stays readable with no horizontal scrolling. | tested, no scrolling required. | — |
+| DevTools inspection | I can identify an element and affecting CSS rule, try a temporary change, and record what I kept in source. | tested | — |
+| Save and reload | A CSS change I keep in the source survives reload. | tested made changes, saved & reloaded. | — |
 
-- Date and browser used: TODO
-- One conclusion from these tests: TODO
+- Date and browser used: 12/3/26, Explorer
+- One conclusion from these tests: Can visually see how the page turned out.

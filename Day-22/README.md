@@ -15,13 +15,14 @@ Complete this separate page for Assignment 1. Choose fictional content different
 
 ## My explanation
 
-- Fictional activity and intended visitor: TODO
-- What `index.html` contributes: TODO
-- What `style.css` contributes: TODO
-- Element and CSS rule I inspected in DevTools: TODO
-- One responsive choice, where it is in my code, and why it helps: TODO
-- Any repair, retest, or unfinished part: TODO
+- Fictional activity and intended visitor: fashion blog
+- What `index.html` contributes: the topic/structure
+- What `style.css` contributes: the design
+- Element and CSS rule I inspected in DevTools: h1 and font size
+- One responsive choice, where it is in my code, and why it helps: media query in my style.css file to adjust the navigation links
+- Any repair, retest, or unfinished part: I saved my HTML, CSS, and Js files, opened my website in the browser, and checked the layout. I also tested the Js output in the browser console. No additional repairs were needed.
 
 ## How I opened the page
 
 TODO: Explain the local file route or the Codespaces preview command/path you actually used. Keep credentials and private preview links out of the repository.
+I opened my index.html in explorer by right clickimg and selecting reveal in file explorer.

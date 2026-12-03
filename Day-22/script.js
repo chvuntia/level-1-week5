@@ -1,1 +1,2 @@
-console.log("Hello from the browser");
+console.log("Welcome to The Street Edit!");
+console.log("Fashion has no rules. Style has no limits.");

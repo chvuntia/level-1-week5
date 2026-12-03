@@ -5,10 +5,10 @@ This folder is Assignment 2, worth 5 points. Complete it independently using Wee
 
 ## My plan
 
-- Fictional event and intended visitor: TODO
-- User story: As someone considering TODO, I want to switch between TODO and TODO so I can TODO.
-- Exact initial summary message: TODO
-- Exact preparation-details message: TODO
+- Fictional event and intended visitor: Fashion blog, young women.
+- User story: As someone considering an interest in fashion/web design , I want to switch between creating blogs and creating apps so I can assist users with styling tips.
+- Exact initial summary message: My project, The Street Edit, is a street style fashion blog that shares urban fashion trends, outfit inspiration, and style tips for fashion lovers.
+- Exact preparation-details message: Visitors should prepare their creativity, an open mind, comfortable clothing, and accessories that express their personal style.
 
 ## Build checklist
 

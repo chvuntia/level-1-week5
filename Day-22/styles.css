@@ -1,5 +1,40 @@
 /* TODO: Add your page's spacing, readable text, and responsive layout. */
 /* Check the result around 320px and 1280px wide. */
 body {
-  font-family: Arial, sans-serif;
+ font-family: Arial, sans-serif; 
+background-color: #c77d70;
+color: black;
+margin: 0;
+padding: 0;
+}
+header {
+background-color: black;
+color: white;
+text-align: center;
+padding: 20px;
+}
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+main {
+    padding: 20px;
+}
+
+section {
+    background-color: white;
+    padding: 15px;
+   margin-bottom: 20px;
+}
+h2 {
+    color: #080808;
+}
+
+footer {
+ background-color: black;
+ color: white;
+ text-align: center;
+ padding: 10px;
 }
