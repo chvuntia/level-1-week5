@@ -32,13 +32,13 @@ TODO: Record the route you used and, if applicable, the command you used to star
 
 ## My explanation
 
-- What my HTML provides: TODO
-- What my CSS provides: TODO
-- What my JavaScript provides: TODO
-- My button ID, paragraph ID, Boolean variable, and function name: TODO
-- One activation, traced from the event through the state change and return value to the visible message: TODO
-- One specific decision or problem, and how I checked it: TODO
-- Any unfinished work or assistance to acknowledge: TODO
+- What my HTML provides: My HTML provides the structure of my website. It also connects my CSS and JavaScript files.
+- What my CSS provides: My CSS controls the appearance of my website. It also makes the page responsive for smaller screens and includes a visible keyboard focus outline for accessibility.
+- What my JavaScript provides: My JavaScript makes the fashion inspiration button interactive. When a visitor clicks the button, the message changes. When they click it again, the original message returns.
+- My button ID, paragraph ID, Boolean variable, and function name: Button ID: fashionButton,Paragraph ID: fashionMessage, Boolean variable: isInspired, Function name: getFashionMessage, Parameter: isInspired
+- One activation, traced from the event through the state change and return value to the visible message: When a visitor clicks the fashion inspiration button, the click event activates the JavaScript. The Boolean variable changes from false to true
+- One specific decision or problem, and how I checked it: I checked the design at 320px and 1280px widths and used the Tab key to test the button's keyboard focus.
+- Any unfinished work or assistance to acknowledge: I used ChatGPT for assistance with organizing my HTML, CSS, and JavaScript.
 
 ## Final check
 
